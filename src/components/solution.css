@@ -1,0 +1,27 @@
+#solution .prod { width: auto; justify-content: flex-start; }
+#solution .prod button { height: auto; min-height: 72px; flex: 0 1 auto; white-space: normal; justify-content: flex-start; }
+#solution .prod button small { display: block; line-height: 1.5; margin-top: 3px; }
+#solution .prod .product-icon { width: 34px; height: 40px; flex: none; }
+#solution .ba { width: auto; gap: 0; }
+#solution .ba button { min-height: 44px; }
+#solution .stg { height: auto; min-height: 44px; white-space: normal; justify-content: flex-start; align-items: flex-start; }
+#solution .stage-copy { display: block; flex: 1; min-width: 0; }
+#solution .pbar { display: none; }
+#solution .stg.on .pbar { display: block; }
+#solution .sol-ctrl .btn { min-height: 44px; }
+#solution button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+#solution button:disabled { opacity: .5; cursor: wait; }
+@media (max-width: 600px) {
+  #solution .prod { display: grid; grid-template-columns: 1fr; }
+  #solution .prod button { width: 100%; }
+  #solution .sol-ctrl { align-items: flex-start; flex-wrap: wrap; }
+  #solution .cap { top: 70px; padding: 10px 12px; gap: 8px; }
+  #solution .cap b { font-size: 14px; }
+  #solution .cap small { font-size: 11.5px; }
+  #solution .capn { width: 30px; height: 30px; font-size: 14px; }
+  #solution .inset span { left: 4px; top: 4px; right: 4px; font-size: 10px; padding: 3px 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #solution button { transition: none; }
+  #solution .row:hover { transform: none; }
+}

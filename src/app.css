@@ -1,0 +1,61 @@
+.scalp-lab { min-width: 0; }
+.scalp-lab button:focus-visible, .scalp-lab [role="slider"]:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.scalp-lab button:disabled { cursor: not-allowed; opacity: .45; }
+.skip-link { position: fixed; left: 16px; top: -100px; z-index: 100; padding: 12px 18px; border-radius: 10px; background: var(--card); color: var(--accent); }
+.skip-link:focus { top: 12px; }
+.scalp-lab header p { max-width: 100%; }
+.scalp-lab .solbtn, .scalp-lab .btn, .scalp-lab .pill { min-height: 44px; height: auto; }
+.scalp-lab .topbar { z-index: 2; }
+.scalp-lab #info { z-index: 3; }
+.scalp-lab #info .x { min-height: 44px; width: 44px; top: 0; right: 0; }
+.scalp-lab #info h3 { padding-right: 30px; }
+.model-loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; color: var(--muted); font-size: 14px; }
+.loading-orbit { width: 36px; height: 36px; border: 2px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: loading-spin 1s linear infinite; }
+@keyframes loading-spin { to { transform: rotate(360deg); } }
+.model-error { position: absolute; top: 110px; left: 24px; right: 24px; width: auto; background: var(--card); }
+.model-error button { margin-top: 12px; }
+.exploration-tabs { display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0; }
+.scalp-lab .tabs { height: auto; width: 100%; background: transparent; border-radius: 0; flex-shrink: 0; }
+.scalp-lab .tab { min-height: 66px; border: 0; box-shadow: none; white-space: nowrap; }
+.scalp-lab .tab[data-state="active"] { background: transparent; box-shadow: none; }
+.scalp-lab .tab::after { display: none; }
+.scalp-lab .content { min-height: 0; }
+.exploration-tab-content { margin: 0; outline: none; }
+.scalp-lab .row { height: auto; justify-content: flex-start; white-space: normal; min-height: 44px; color: var(--ink); }
+.scalp-lab .row > span:not(.sw):not(.n):not(.dot) { min-width: 0; }
+.scalp-lab .parts button { height: auto; min-height: 44px; white-space: normal; }
+.scalp-lab .flowbtn { height: auto; width: 100%; white-space: normal; padding: 0; min-height: 44px; }
+.scalp-lab .flowbtn svg { width: 26px; height: 26px; color: var(--accent); }
+.scalp-lab .flow .c { min-width: 0; }
+.step-number { font-size: 12px; color: var(--muted); }
+.hair-cycle { margin-top: 10px; }
+.hair-parts { margin-top: 12px; }
+.factor-groups { gap: 0; }
+.factor-set { gap: 0; min-width: 0; }
+.scalp-lab .factor-set .grp { margin: 14px 0 7px; padding: 0; font-size: 11.5px; }
+.scalp-lab .factor-copy { flex: 1; min-width: 0; }
+.scalp-lab .factor-copy label { display: block; cursor: pointer; }
+.scalp-lab .factor-copy [data-slot="field-description"] { margin: 0; }
+.scalp-lab .chip [role="switch"] { margin-left: auto; flex-shrink: 0; align-self: center; }
+.scalp-lab .chip [role="switch"]::before { content: ''; position: absolute; inset: -12px -5px; }
+.scalp-lab .agebox [data-slot="field"] { gap: 0; }
+.scalp-lab .agehead label { font-size: 12.5px; font-weight: 600; }
+.scalp-lab .agehead output { color: var(--accent); }
+.scalp-lab .agerow [data-slot="slider"] { flex: 1; width: auto; min-height: 32px; }
+.scalp-lab .agerow [data-slot="slider-track"] { height: 8px; background: linear-gradient(90deg,#f3a9a2,#d9b89d,#a7978a); }
+.scalp-lab .agerow [data-slot="slider-range"] { background: transparent; }
+.scalp-lab .agerow [data-slot="slider-thumb"] { width: 20px; height: 20px; background: white; border: 3px solid var(--accent); }
+@media (max-width: 900px) {
+  .scalp-lab .app { min-height: 100svh; }
+  .scalp-lab .topbar { right: 12px; left: 12px; justify-content: flex-end; gap: 6px; }
+  .scalp-lab .pill { padding: 7px 10px; font-size: 12px; }
+  .scalp-lab .content { overflow: visible; }
+  .scalp-lab #info { top: 68px; max-height: calc(100% - 170px); overflow-y: auto; }
+  .scalp-lab .agebox { bottom: 12px; }
+  .scalp-lab .tabs { padding-inline: 10px; }
+  .scalp-lab .content { padding-inline: 16px; }
+  .scalp-lab .nav { padding-inline: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
